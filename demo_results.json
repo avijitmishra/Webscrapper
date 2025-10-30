@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://httpbin.org/html",
+    "phones": [],
+    "emails": [],
+    "status": "success",
+    "error": null
+  },
+  {
+    "url": "https://example.com",
+    "phones": [],
+    "emails": [],
+    "status": "success",
+    "error": null
+  }
+]
